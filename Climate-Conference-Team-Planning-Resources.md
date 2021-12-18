@@ -1,4 +1,4 @@
-Conference links (1 of 2)
+GreenEarthOS.org Climate landing page
 
 ### climate conferences
 -  [List](https://github.com/hackforla/GreenEarthOS/issues/65) | [Comparative analysis](https://docs.google.com/spreadsheets/d/1M_YCauZ57cCHoxYfipm8XpQYX0pMA7mFvYKFGDqbi_0/edit#gid=1285666731)
@@ -15,3 +15,4 @@ Conference links (1 of 2)
 ### Research plan components to inform what we will build
 - [C&C Analysis for event listing sites](https://docs.google.com/spreadsheets/d/10dyzepepyAriMHs6YAdtqgDgKwqI4ZLhhIJ4a0F4IBA/edit?usp=sharing)
 - [Draft of Survey Form to ask projects if they use events in their funding](https://forms.gle/GFt3M8G88muwfsLn9) | [#87](https://github.com/hackforla/GreenEarthOS/issues/87)
+- GreenEarthOS.org Climate landing page: http://www.greenearthos.org/Climate-Conferences/
