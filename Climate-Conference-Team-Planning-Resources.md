@@ -14,3 +14,4 @@ Conference links (1 of 2)
 
 ### Research to inform what we will build
 - [C&C Analysis for event listing sites](https://docs.google.com/spreadsheets/d/10dyzepepyAriMHs6YAdtqgDgKwqI4ZLhhIJ4a0F4IBA/edit?usp=sharing)
+- [Draft of Survey Form to ask projects if they use events in their funding](https://forms.gle/GFt3M8G88muwfsLn9)
