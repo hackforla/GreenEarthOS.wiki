@@ -17,3 +17,4 @@ https://github.com/hackforla/GreenEarthOS/issues/84
 - [C&C Analysis for event listing sites](https://docs.google.com/spreadsheets/d/10dyzepepyAriMHs6YAdtqgDgKwqI4ZLhhIJ4a0F4IBA/edit?usp=sharing)
 - [Draft of Survey Form to ask projects if they use events in their funding](https://forms.gle/GFt3M8G88muwfsLn9) | [#87](https://github.com/hackforla/GreenEarthOS/issues/87)
 - GreenEarthOS.org Climate landing page: http://www.greenearthos.org/Climate-Conferences/
+- Audience Identification [#10](https://github.com/hackforla/GreenEarthOS/issues/10)
