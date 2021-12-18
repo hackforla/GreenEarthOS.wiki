@@ -14,4 +14,4 @@ Conference links (1 of 2)
 
 ### Research plan components to inform what we will build
 - [C&C Analysis for event listing sites](https://docs.google.com/spreadsheets/d/10dyzepepyAriMHs6YAdtqgDgKwqI4ZLhhIJ4a0F4IBA/edit?usp=sharing)
-- [Draft of Survey Form to ask projects if they use events in their funding](https://forms.gle/GFt3M8G88muwfsLn9) | https://github.com/hackforla/GreenEarthOS/issues/87
+- [Draft of Survey Form to ask projects if they use events in their funding](https://forms.gle/GFt3M8G88muwfsLn9) | [#87](https://github.com/hackforla/GreenEarthOS/issues/87)
