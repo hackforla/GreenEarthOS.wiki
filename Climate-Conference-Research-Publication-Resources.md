@@ -18,3 +18,6 @@ https://github.com/hackforla/GreenEarthOS/issues/84
 - [Draft of Survey Form to ask projects if they use events in their funding](https://forms.gle/GFt3M8G88muwfsLn9) | [#87](https://github.com/hackforla/GreenEarthOS/issues/87)
 - GreenEarthOS.org Climate landing page: http://www.greenearthos.org/Climate-Conferences/
 - Audience Identification [#10](https://github.com/hackforla/GreenEarthOS/issues/10)
+
+### Team Resources
+- [Google drive folder for climate conference info](https://drive.google.com/drive/folders/1rgytYg9HeSdBYn8V9w3w0zJoP_LEznKC)
