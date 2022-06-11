@@ -21,3 +21,4 @@ https://github.com/hackforla/GreenEarthOS/issues/84
 
 ### Team Resources
 - [Google drive folder for climate conference info](https://drive.google.com/drive/folders/1rgytYg9HeSdBYn8V9w3w0zJoP_LEznKC)
+- [Link to all issues for Climate Conferences](https://github.com/hackforla/GreenEarthOS/issues?q=is%3Aissue+label%3A%22Bucket%3A+Climate+Conferences%22+)
